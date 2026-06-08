@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Download TikTok Video & Foto - Tanpa Watermark | TikSaver</title>
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS External -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="hero">
+    <h1>
+      <i class="fab fa-tiktok"></i> 
+      TikSaver 
+      <span style="font-size: 0.9rem; background: #ffffff20; padding: 0.2rem 0.8rem; border-radius: 30px;">No Watermark</span>
+    </h1>
+    <p>Download video TikTok & Foto cepat.</p>
+    <div class="badge-support">
+      <i class="fas fa-link"></i> Support: https://vt.tiktok.com/abcde
+    </div>
+  </div>
+
+  <!-- Device Info Section - Warna Putih -->
+  <div class="device-info">
+    <div class="device-clock" id="clockDisplay">
+      <i class="fas fa-clock"></i>
+      <span id="timeText">--:--:--</span>
+    </div>
+    <div class="device-battery" id="batteryDisplay">
+      <i class="fas fa-battery-full"></i>
+      <span id="batteryText">--%</span>
+    </div>
+    <div class="device-calendar" id="calendarDisplay">
+      <i class="fas fa-calendar-alt"></i>
+      <span id="dateText">--/--/----</span>
+    </div>
+  </div>
+
+  <div class="card-form">
+    <div class="input-group">
+      <i class="fab fa-tiktok"></i>
+      <input type="text" id="tiktokUrl" placeholder="Contoh: https://vt.tiktok.com/abcde/" spellcheck="false">
+      <button id="fetchBtn" class="btn-download"><i class="fas fa-download"></i> Proses & Download</button>
+    </div>
+    <p style="font-size: 0.7rem; margin-top: 12px; color: #475569;">
+      <i class="fas fa-check-circle" style="color:#10b981;"></i> Support semua format shortlink: 
+      <strong>vt.tiktok.com/abcde</strong> , <strong>tiktok.com/@user/video/xxx</strong>
+    </p>
+  </div>
+
+  <div id="loadingArea" style="display: none;" class="loader-area">
+    <div class="spinner"></div>
+  </div>
+
+  <div id="resultArea"></div>
+  <div id="errorArea"></div>
+
+  <!-- Social Media Links - Tengah Bawah -->
+  <div class="social-footer">
+    <div class="social-title">
+      <i class="fas fa-share-alt"></i> Hubungi Kami
+    </div>
+    <div class="social-links">
+      <a href="https://www.instagram.com/kyzz63_?igsh=MXBmM2w5d3Zrdm5xbw==" target="_blank" rel="noopener noreferrer" class="social-link instagram">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+      <a href="https://wa.me/6285189719973" target="_blank" rel="noopener noreferrer" class="social-link whatsapp">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="https://t.me/ibuIuu" target="_blank" rel="noopener noreferrer" class="social-link telegram">
+        <i class="fab fa-telegram-plane"></i> Telegram
+      </a>
+      <a href="https://www.tiktok.com/@prince.kyzz63?_r=1&_t=ZS-96yrzUUdgRw" target="_blank" rel="noopener noreferrer" class="social-link tiktok">
+        <i class="fab fa-tiktok"></i> TikTok
+      </a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <i class="fab fa-tiktok"></i> TikSaver — Unduh video TikTok & Foto tanpa watermark By ikii
+    <br>Gunakan secara bijak, hormati hak cipta.
+  </div>
+</div>
+
+<!-- JavaScript External -->
+<script src="script.js"></script>
+</body>
+</html>
